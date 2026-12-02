@@ -101,7 +101,7 @@ The circle must be drawn (or placed) more than 1 metre from any obstacle and at 
 
 The interior of the circle can be completely cleared of grit/pebbles etc. during the end but must be put back in good order when the end is over.
 
-The players’ feet must be entirely on the inside of the circle and not encroach on its perimeter and they must not leave it or be lifted completely off the ground until the thrown boule has touched the ground. No part of the body may touch the ground outside the circle. Any player not respecting this rule shall incur the penalties as provided in article 35.
+The players’ feet must be entirely on the inside of the circle and not encroach on its perimeter and they must not leave it or be lifted completely off the ground until the thrown boule has touched the ground. No part of the body may touch the ground outside the circle. Any player not respecting this rule shall incur the penalties as provided in [article 35](#article-35-penalties).
 
 As an exception, those disabled in the lower limbs are permitted to place only one foot inside the circle, but the other foot must not be in front of it. For players throwing from a wheelchair, at least one wheel (that on the side of the throwing arm) must rest inside the circle.
 
@@ -117,7 +117,7 @@ The team winning the toss, or the previous end will have only one attempt to thr
 
 If this jack is not valid it is handed to the opponent who must place it on the terrain at a valid position. 
 
-If the jack is not placed in a valid position by the second team, the player who placed it shall be subject to the penalties outlined in article 35, In the event of a repeat offence, a new card will be issued to the whole team, in addition to any cards previously received.
+If the jack is not placed in a valid position by the second team, the player who placed it shall be subject to the penalties outlined in [article 35](#article-35-penalties), In the event of a repeat offence, a new card will be issued to the whole team, in addition to any cards previously received.
 
 The throwing of the jack by one member of the team does not imply that they are obliged to be the first to play.
 
@@ -166,7 +166,7 @@ If the opponent has also played a boule, the jack is definitely deemed valid and
 The jack is dead in the following 7 cases:
 
 1. When the jack is displaced into an out of bounds area, even if it comes back on to the authorised playing area. A jack straddling the boundary of an authorised terrain is valid. It becomes dead only after having completely crossed the boundary of the authorised terrain or the dead ball line, that is to say, when it is entirely beyond the boundary when viewed from directly above. A puddle, on which a jack floats freely, is considered to be an out of bounds area.
-2. When, still on the authorised terrain, the moved jack is not visible from the circle, as defined in article 7. However, a jack masked by a boule is not dead. The umpire is authorised to temporarily remove a boule to declare whether the jack is visible.
+2. When, still on the authorised terrain, the moved jack is not visible from the circle, as defined in [article 7](#article-7-valid-distances-for-the-thrown-jack). However, a jack masked by a boule is not dead. The umpire is authorised to temporarily remove a boule to declare whether the jack is visible.
 3. When the jack is displaced to more than 20 metres (for Juniors and Seniors) or 15 metres (for the younger players) or less than 3 metres from the throwing circle.
 4. When on marked out playing areas, the jack crosses more than one lane immediately to the side of the lane in use and when it crosses the end line of the lane.
 5. When the displaced jack cannot be found, the search time being limited to 5 minutes.
@@ -177,7 +177,7 @@ The jack is dead in the following 7 cases:
 
 It is strictly forbidden for players to press down, displace or crush any obstacle whatever on the playing area. However, the player about to throw the jack is authorised to test the landing point with one of their boules by tapping the ground no more than three times. Furthermore, the player who is about to play, or one of their partners, may fill in a hole which would have been made by one boule played previously.
 
-For not complying with this rule, especially in the case of sweeping in front of a boule to be shot, the players incur the penalties outlined in article 35.
+For not complying with this rule, especially in the case of sweeping in front of a boule to be shot, the players incur the penalties outlined in [article 35](#article-35-penalties).
 
 ### Article 11. Changing of jack or boule
 
@@ -200,13 +200,13 @@ If the jack is moved by a boule played in this game, it is valid.
 
 ### Article 13. Jack moved into another game
 
-If, during an end, the jack is displaced onto another terrain of play, marked out or not, the jack is valid subject to the conditions outlined in article 9.
+If, during an end, the jack is displaced onto another terrain of play, marked out or not, the jack is valid subject to the conditions outlined in [article 9](#article-9-dead-jack-during-an-end).
 
 The players using this jack will wait, if there is room, for the players in the other game to complete their end, before completing their own.
 
 The players concerned by the application of this rule must show patience and courtesy.
 
-At the following end the teams continue on the terrain which had been allotted to them and the jack is thrown again from the place it occupied when it was displaced, subject to the conditions of article 7.
+At the following end the teams continue on the terrain which had been allotted to them and the jack is thrown again from the place it occupied when it was displaced, subject to the conditions of [article 7](#article-7-valid-distances-for-the-thrown-jack).
 
 ### Article 14. Rules to apply if the jack is dead
 
@@ -228,7 +228,7 @@ Paragraphs b) and c) can only be applied if the position of the jack was previou
 
 If this was not the case, the jack will remain where it is found.
 
-If, after having been struck, the jack travels into an out of bounds area before returning, finally, on to the playing area, it is classed as dead and the actions defined in article 14 apply.
+If, after having been struck, the jack travels into an out of bounds area before returning, finally, on to the playing area, it is classed as dead and the actions defined in [article 14](#article-14-rules-to-apply-if-the-jack-is-dead) apply.
 
 ## Boules
 
@@ -238,13 +238,13 @@ The first boule of an end is thrown by a player belonging to the team that has w
 
 The boules must be played one at a time.
 
-Any boule thrown cannot be replayed. However, boules must be replayed if they have been stopped or deviated accidentally from their course between the throwing circle and the jack by a boule or jack coming from another game, or by an animal or any moving object (football, etc.) and in the case defined in article 8, third paragraph.
+Any boule thrown cannot be replayed. However, boules must be replayed if they have been stopped or deviated accidentally from their course between the throwing circle and the jack by a boule or jack coming from another game, or by an animal or any moving object (football, etc.) and in the case defined in [article 8](#article-8-for-the-thrown-jack-to-be-valid), third paragraph.
 
-Before throwing their boule, the player must remove from it any trace of mud or whatever deposit, under threat of penalties outlined in article 35.
+Before throwing their boule, the player must remove from it any trace of mud or whatever deposit, under threat of penalties outlined in [article 35](#article-35-penalties).
 
 If the first boule played goes out-of-bounds, it is for the opponent to play first then alternately so long as there are no boules on the designated terrain.
 
-If, after shooting or pointing, there are no boules left in the authorised area, the provisions of article 29 relating to boules equidistant from the jack apply.
+If, after shooting or pointing, there are no boules left in the authorised area, the provisions of [article 29](#article-29-boules-equidistant-from-the-jack) relating to boules equidistant from the jack apply.
 
 ### Article 17. Behaviour of players and spectators during a game
 
@@ -258,9 +258,9 @@ The players who do not observe these regulations could be excluded from the comp
 
 ### Article 18. Throwing of the boules and boules going outside the terrain
 
-Absolutely no-one, as a test, may throw their boules during a game including away from the lane where they are playing. Players who do not observe this rule could be penalised as set out in article 35.
+Absolutely no-one, as a test, may throw their boules during a game including away from the lane where they are playing. Players who do not observe this rule could be penalised as set out in [article 35](#article-35-penalties).
 
-During an end, boules going outside the marked terrain are valid except as in the application of article 19.
+During an end, boules going outside the marked terrain are valid except as in the application of [article 19](#article-19-dead-boules).
 
 ### Article 19. Dead boules
 
@@ -293,7 +293,7 @@ Once the jack is thrown each player has the maximum duration of one minute to pl
 
 The same requirements apply to the throwing of the jack.
 
-All players not respecting this rule, incur the penalties outlined in article 35.
+All players not respecting this rule, incur the penalties outlined in [article 35](#article-35-penalties).
 
 ### Article 22. Displaced boules
 
@@ -311,7 +311,7 @@ In the event of it occurring again during the game, the guilty player’s boule 
 
 ### Article 24. Boules thrown contrary to the rules
 
-Except for cases in which these rules provide specific and graduated penalties as outlined in article 35, any boule thrown contrary to the rules is dead and if marked, anything that it has displaced in its travel is put back in place. However, the opponent has the right to apply the advantage rule and declare it to be valid.
+Except for cases in which these rules provide specific and graduated penalties as outlined in [article 35](#article-35-penalties), any boule thrown contrary to the rules is dead and if marked, anything that it has displaced in its travel is put back in place. However, the opponent has the right to apply the advantage rule and declare it to be valid.
 
 In this case, the boule pointed or shot, is valid and anything it has displaced remains in its place.
 
@@ -329,7 +329,7 @@ The measuring of a point is the responsibility of the player who last played or 
 
 Measuring must be done with appropriate instruments, which each team must possess.
 
-Notably, it is forbidden to effect measurements with the feet. The players who do not observe this rule will incur the penalties outlined in article 35.
+Notably, it is forbidden to effect measurements with the feet. The players who do not observe this rule will incur the penalties outlined in [article 35](#article-35-penalties).
 
 Whatever positions the boules to be measured may hold, and at whatever stage the end may be, an umpire can be consulted and their decision is final. During the time that an umpire is measuring the players must be at least 2 metres away.
 
@@ -385,7 +385,7 @@ An incomplete team has the right to start a game without waiting for its absent 
 
 No player may be absent from a game or leave the playing area without the authorisation of an umpire. In any case this absence will not interrupt the course of the game, nor the obligation for the partners to play their boules in the specified minute. If the player has not returned by the time they are to play their boules, they are cancelled at the rate of one boule per minute.
 
-If permission has not been granted the penalties outlined in article 35 shall apply.
+If permission has not been granted the penalties outlined in [article 35](#article-35-penalties) shall apply.
 
 In the case of an accident or medical problem officially recognised by a doctor, the player may be granted a maximum absence of fifteen minutes. If using this option should prove fraudulent, the player and their team will be immediately excluded from the competition.
 
@@ -430,7 +430,7 @@ If, after the announcement to start a new phase of the competition (2nd round, 3
 
 ### Article 38. Lack of Sportsmanship
 
-The teams that argue during a game, who show lack of sportsmanship and respect towards the public, the organisers or the umpires, will be excluded from the competition. This exclusion can incur non-acceptance of the results, as well as the application of penalties set out in article 39.
+The teams that argue during a game, who show lack of sportsmanship and respect towards the public, the organisers or the umpires, will be excluded from the competition. This exclusion can incur non-acceptance of the results, as well as the application of penalties set out in [article 39](#article-39-bad-behaviour).
 
 ### Article 39. Bad behaviour
 
