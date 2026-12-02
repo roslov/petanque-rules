@@ -4,16 +4,16 @@ Applicable to all territories of the national federations, members of the FIPJP
 
 ## General rules
 
-### Article 1, Composition of teams
+### Article 1. Composition of teams
 
 Pétanque is a sport in which:
 
-— 3 players play against 3 players (triples).
+- 3 players play against 3 players (triples).
 
 It can also be played by:
 
-— 2 players against 2 players (doubles).
-— 1 player against 1 player (singles).
+- 2 players against 2 players (doubles).
+- 1 player against 1 player (singles).
 
 In triples, each player uses 2 boules.
 
@@ -21,13 +21,13 @@ In doubles and singles, each player uses 3 boules.
 
 No other formula is allowed.
 
-### Article 2, Characteristics of approved boules
+### Article 2. Characteristics of approved boules
 
-Pétanque is played with boules approved by the F.I.P.J.P. and which conform to the following criteria:
+Pétanque is played with boules approved by the FIPJP and which conform to the following criteria:
 
-1) To be made of metal.
-2) To have a diameter between 7.05 cm (minimum) and 8 cm (maximum).
-3) To have a weight of between 650 grams (minimum) and 800 grams (maximum).
+1. To be made of metal.
+2. To have a diameter between 7.05 cm (minimum) and 8 cm (maximum).
+3. To have a weight of between 650 grams (minimum) and 800 grams (maximum).
 
     For competitions reserved for players who are aged 11 years or less in the year, they may use boules that weigh 600 grammes and are 65 mm in diameter provided that they are made under one of the approved labels.
 
@@ -35,7 +35,7 @@ Pétanque is played with boules approved by the F.I.P.J.P. and which conform to 
 
     The player’s first and last names (or initials) may also be engraved on them, as well as various logos, initials, acronyms or similar detail, in accordance with the specifications relating to the manufacture of the boules.
 
-4) The boule must be hollow and not contain any material such as lead, sand, mercury etc. As a general rule, the boules must not be tampered with in any way, nor altered or modified after machining by the approved manufacturer. Importantly, re-tempering of the boules in order to modify the hardness applied by the manufacturer is forbidden.
+4. The boule must be hollow and not contain any material such as lead, sand, mercury etc. As a general rule, the boules must not be tampered with in any way, nor altered or modified after machining by the approved manufacturer. Importantly, re-tempering of the boules in order to modify the hardness applied by the manufacturer is forbidden.
 
 ### Article 2a, Penalties for irregular boules
 
@@ -49,7 +49,7 @@ Complaints relating to 4) are admissible at any time during the game, but they m
 
 An umpire or the jury may, at any time, require examination of the boules of one or several players.
 
-### Article 3, Approved jacks
+### Article 3. Approved jacks
 
 Jacks are made of wood, or of a synthetic material bearing the manufacturer’s mark and having obtained the FIPJP’s approval in line with the precise specification relating to the required standards.
 
@@ -59,13 +59,13 @@ Their weight must be between 10 and 18 grams.
 
 Painted jacks are authorised, but at no time must they, nor the jacks made of wood, be capable of being picked up with a magnet.
 
-### Article 4, Licences
+### Article 4. Licences
 
 To be registered in a competition each player must present their licence, or, in accordance with the rules of their federation, a document proving their identity, and that they are a member of that federation.
 
 ## Play
 
-### Article 5, Area of play and terrain rules
+### Article 5. Area of play and terrain rules
 
 Pétanque is played on any surface. However, by the decision of the organising committee or an umpire, the teams may be required to play on a marked and defined terrain. In this case, the terrain for National Championships and International Competitions, must have the following minimum dimensions: 15 metres long x 4 metres wide.
 
@@ -81,7 +81,7 @@ Games are played to 13 points, with the possibility of leagues and qualifying he
 
 Some competitions can be organised within time limits. These must always be played within marked lanes and all the lines marking these lanes are dead ball lines.
 
-### Article 6, Start of play and rules regarding the circle
+### Article 6. Start of play and rules regarding the circle
 
 The players must draw lots (toss a coin) to decide which team will choose the terrain, if it has not been allocated by the organisers, and to be the first to throw the jack.
 
@@ -123,16 +123,16 @@ The throwing of the jack by one member of the team does not imply that they are 
 
 The players must mark the position of the jack initially and after each time it is moved. No claims will be allowed for an unmarked jack and the umpire will rule only on the position of the jack on the terrain.
 
-### Article 7, Valid distances for the thrown jack
+### Article 7. Valid distances for the thrown jack
 
 For the thrown jack to be valid, the following conditions apply:
 
-1) That the distance separating it from the internal edge of the circle must be
+1. That the distance separating it from the internal edge of the circle must be
     - 6 metres minimum and 10 metres maximum for Juniors and Seniors.
     - For competitions intended for younger players, shorter distances may be applied.
-2) That the throwing circle must be a minimum of 1 metre from any obstacle and 1.5 metres from another circle or jack in use.
-3) That the jack must be a minimum of 50 cm from any obstacle and from the end line of the lane, it must also be a minimum of 1.5 metres from another circle or jack in use. (note: no minimum distance is required from the “side” line that separates the lanes or the dead ball lines at the side of the lanes).
-4) That the jack must be visible to the player whose feet are placed astride the extreme limits of the interior of the circle and whose body is absolutely upright. In case of dispute on this point, the umpire decides, without appeal, if the jack is visible.
+2. That the throwing circle must be a minimum of 1 metre from any obstacle and 1.5 metres from another circle or jack in use.
+3. That the jack must be a minimum of 50 cm from any obstacle and from the end line of the lane, it must also be a minimum of 1.5 metres from another circle or jack in use. (note: no minimum distance is required from the “side” line that separates the lanes or the dead ball lines at the side of the lanes).
+4. That the jack must be visible to the player whose feet are placed astride the extreme limits of the interior of the circle and whose body is absolutely upright. In case of dispute on this point, the umpire decides, without appeal, if the jack is visible.
 
 At the following end the jack is thrown from a circle placed or traced around the point where it finished at the previous end, except in the following cases:
 
@@ -149,7 +149,7 @@ In any case, the team which lost the jack after the invalid throw must play the 
 
 The team that won the right to throw the jack have a maximum of one minute to do so. The team that won the right to place the jack after the unsuccessful throw of the opponent must do so immediately.
 
-### Article 8, For the thrown jack to be valid
+### Article 8. For the thrown jack to be valid
 
 If the thrown jack is stopped by an umpire, an opponent, a spectator, an animal or any moving object, it is not valid and must be thrown again.
 
@@ -161,36 +161,36 @@ Before the jack is given to the opponent to place, both teams must have recognis
 
 If the opponent has also played a boule, the jack is definitely deemed valid and no objection is admissible.
 
-### Article 9, Dead Jack during an end
+### Article 9. Dead Jack during an end
 
 The jack is dead in the following 7 cases:
 
-1) When the jack is displaced into an out of bounds area, even if it comes back on to the authorised playing area. A jack straddling the boundary of an authorised terrain is valid. It becomes dead only after having completely crossed the boundary of the authorised terrain or the dead ball line, that is to say, when it is entirely beyond the boundary when viewed from directly above. A puddle, on which a jack floats freely, is considered to be an out of bounds area.
-2) When, still on the authorised terrain, the moved jack is not visible from the circle, as defined in article 7. However, a jack masked by a boule is not dead. The umpire is authorised to temporarily remove a boule to declare whether the jack is visible.
-3) When the jack is displaced to more than 20 metres (for Juniors and Seniors) or 15 metres (for the younger players) or less than 3 metres from the throwing circle.
-4) When on marked out playing areas, the jack crosses more than one lane immediately to the side of the lane in use and when it crosses the end line of the lane.
-5) When the displaced jack cannot be found, the search time being limited to 5 minutes.
-6) When an out of bounds area is situated between the jack and the throwing circle.
-7) When, in time limited games, the jack leaves the designated playing area
+1. When the jack is displaced into an out of bounds area, even if it comes back on to the authorised playing area. A jack straddling the boundary of an authorised terrain is valid. It becomes dead only after having completely crossed the boundary of the authorised terrain or the dead ball line, that is to say, when it is entirely beyond the boundary when viewed from directly above. A puddle, on which a jack floats freely, is considered to be an out of bounds area.
+2. When, still on the authorised terrain, the moved jack is not visible from the circle, as defined in article 7. However, a jack masked by a boule is not dead. The umpire is authorised to temporarily remove a boule to declare whether the jack is visible.
+3. When the jack is displaced to more than 20 metres (for Juniors and Seniors) or 15 metres (for the younger players) or less than 3 metres from the throwing circle.
+4. When on marked out playing areas, the jack crosses more than one lane immediately to the side of the lane in use and when it crosses the end line of the lane.
+5. When the displaced jack cannot be found, the search time being limited to 5 minutes.
+6. When an out of bounds area is situated between the jack and the throwing circle.
+7. When, in time limited games, the jack leaves the designated playing area
 
-### Article 10, Displacement of obstacles
+### Article 10. Displacement of obstacles
 
 It is strictly forbidden for players to press down, displace or crush any obstacle whatever on the playing area. However, the player about to throw the jack is authorised to test the landing point with one of their boules by tapping the ground no more than three times. Furthermore, the player who is about to play, or one of their partners, may fill in a hole which would have been made by one boule played previously.
 
 For not complying with this rule, especially in the case of sweeping in front of a boule to be shot, the players incur the penalties outlined in article 35.
 
-### Article 11, Changing of jack or boule
+### Article 11. Changing of jack or boule
 
 Players are forbidden to change the jack or a boule during a game except in the following cases:
 
-1) The one or the other cannot be found, the search time being limited to 5 minutes.
-2) The one or the other is broken: in this case the largest part is taken into consideration.
+1. The one or the other cannot be found, the search time being limited to 5 minutes.
+2. The one or the other is broken: in this case the largest part is taken into consideration.
 
 If boules remain to be played, it is immediately replaced, after measuring, if necessary, by a boule or a jack of identical or similar diameter. At the next end the player concerned can take a new complete set of boules.
 
 ## Jack
 
-### Article 12, Jack masked or displaced
+### Article 12. Jack masked or displaced
 
 If, during an end, a leaf or a piece of paper accidentally masks the jack these objects are removed.
 
@@ -198,7 +198,7 @@ If the jack comes to be moved by the wind or the slope of the terrain, for examp
 
 If the jack is moved by a boule played in this game, it is valid.
 
-### Article 13, Jack moved into another game
+### Article 13. Jack moved into another game
 
 If, during an end, the jack is displaced onto another terrain of play, marked out or not, the jack is valid subject to the conditions outlined in article 9.
 
@@ -208,21 +208,21 @@ The players concerned by the application of this rule must show patience and cou
 
 At the following end the teams continue on the terrain which had been allotted to them and the jack is thrown again from the place it occupied when it was displaced, subject to the conditions of article 7.
 
-### Article 14, Rules to apply if the jack is dead
+### Article 14. Rules to apply if the jack is dead
 
 If, during an end, the jack is dead, one of three cases can apply:
 
-1) Both teams have boules to play, the end is void and the jack is thrown by the team that scored the points in the previous end or who won the toss.
-2) Only one team has boules left to play, this team scores as many points as boules that remain to be played.
-3) The two teams have no more boules in hand, the end is void and the jack is thrown by the team that scored the points in the previous end or who won the toss.
+1. Both teams have boules to play, the end is void and the jack is thrown by the team that scored the points in the previous end or who won the toss.
+2. Only one team has boules left to play, this team scores as many points as boules that remain to be played.
+3. The two teams have no more boules in hand, the end is void and the jack is thrown by the team that scored the points in the previous end or who won the toss.
 
-### Article 15, Positioning the jack after it has been stopped
+### Article 15. Positioning the jack after it has been stopped
 
-1) If the jack, having been hit, is stopped or deviated by a spectator or by an umpire, it remains in this position.
-2) If the jack, having been hit, is stopped or deviated by a player in the authorised playing area, their opponent has the choice of:
-    a). leaving the jack in its new position;
-    b). putting it back in its original position;
-    c). placing it anywhere on the extension of a line going from its original position to the place that it is found, up to a maximum distance of 20 metres from the circle (15 metres for the younger players) and such that it is visible.
+1. If the jack, having been hit, is stopped or deviated by a spectator or by an umpire, it remains in this position.
+2. If the jack, having been hit, is stopped or deviated by a player in the authorised playing area, their opponent has the choice of:
+    - a) leaving the jack in its new position;
+    - b) putting it back in its original position;
+    - c) placing it anywhere on the extension of a line going from its original position to the place that it is found, up to a maximum distance of 20 metres from the circle (15 metres for the younger players) and such that it is visible.
 
 Paragraphs b) and c) can only be applied if the position of the jack was previously marked.
 
@@ -232,7 +232,7 @@ If, after having been struck, the jack travels into an out of bounds area before
 
 ## Boules
 
-### Article 16, Throwing of the first and following boules
+### Article 16. Throwing of the first and following boules
 
 The first boule of an end is thrown by a player belonging to the team that has won the draw or has been the last to score. After that, it is the team that does not hold the point that plays. The player must not use any object or draw a line on the ground to guide them in playing a boule or mark its landing point. Whilst playing their last boule, it is forbidden to carry a boule in the other hand.
 
@@ -246,7 +246,7 @@ If the first boule played goes out-of-bounds, it is for the opponent to play fir
 
 If, after shooting or pointing, there are no boules left in the authorised area, the provisions of article 29 relating to boules equidistant from the jack apply.
 
-### Article 17, Behaviour of players and spectators during a game
+### Article 17. Behaviour of players and spectators during a game
 
 During the regulation time allowed for a player to throw a boule the spectators and players must observe total silence.
 
@@ -256,13 +256,13 @@ The opponents must remain beyond the jack or behind the player and, in both case
 
 The players who do not observe these regulations could be excluded from the competition if, after a warning from an umpire, they persist in their conduct.
 
-### Article 18, Throwing of the boules and boules going outside the terrain
+### Article 18. Throwing of the boules and boules going outside the terrain
 
 Absolutely no-one, as a test, may throw their boules during a game including away from the lane where they are playing. Players who do not observe this rule could be penalised as set out in article 35.
 
 During an end, boules going outside the marked terrain are valid except as in the application of article 19.
 
-### Article 19, Dead boules
+### Article 19. Dead boules
 
 Any boule is dead from the moment that it enters an out of bounds area. A boule straddling the boundary line of the authorised playing area is valid. The boule is dead only after having completely crossed the boundary of the allotted playing area, that is to say, when it is situated entirely beyond the boundary when viewed from directly above. The same applies when, on marked lanes, the boule completely crosses more than one of the lanes alongside the lane in use or when it crosses the end line of the lane.
 
@@ -272,7 +272,7 @@ If the boule comes back into the playing area, either because of the slope of th
 
 Any dead boule must immediately be removed from the game. By default, it will be considered live the moment another boule is played by the opposing team.
 
-### Article 20, Stopped boules
+### Article 20. Stopped boules
 
 Any boule played that is stopped or deviated by a spectator or an umpire, will remain where it comes to rest.
 
@@ -282,12 +282,12 @@ Any boule pointed that is stopped or deviated accidentally by an opponent, can, 
 
 When a boule shot, or hit is stopped or deviated accidentally by a player, the opponent may:
 
-1) leave it where it stopped;
-2) place it on the extension of a line which starts from the original position it occupied to its stopping point, but only on the playable area and only on condition that it had been marked.
+1. leave it where it stopped;
+2. place it on the extension of a line which starts from the original position it occupied to its stopping point, but only on the playable area and only on condition that it had been marked.
 
 The player purposely stopping a moving boule is immediately disqualified, along with their team, for the game in progress.
 
-### Article 21, Time allowed to play
+### Article 21. Time allowed to play
 
 Once the jack is thrown each player has the maximum duration of one minute to play their boule. This short period starts from the moment when the previous boule or jack stops or, if it is necessary to measure a point, from the moment the latter has been carried out.
 
@@ -295,7 +295,7 @@ The same requirements apply to the throwing of the jack.
 
 All players not respecting this rule, incur the penalties outlined in article 35.
 
-### Article 22, Displaced boules
+### Article 22. Displaced boules
 
 If a stationary boule is moved by the wind or slope of the ground, for example, it is put back in its place, provided it has been marked. The same applies to any boule accidentally displaced by a player, an umpire, a spectator, an animal or any moving object.
 
@@ -303,13 +303,13 @@ To avoid any dispute, the players must mark the boules. No claim will be admissi
 
 However, if a boule is moved by a boule played in the same game, it remains in its new position.
 
-### Article 23, A player throwing a boule other than their own
+### Article 23. A player throwing a boule other than their own
 
 The player who plays a boule other than their own receives a warning. The boule played is nevertheless valid but must immediately be replaced, possibly after measuring has been done.
 
 In the event of it occurring again during the game, the guilty player’s boule is disqualified and anything it displaced is put back in place, if their positions were marked.
 
-### Article 24, Boules thrown contrary to the rules
+### Article 24. Boules thrown contrary to the rules
 
 Except for cases in which these rules provide specific and graduated penalties as outlined in article 35, any boule thrown contrary to the rules is dead and if marked, anything that it has displaced in its travel is put back in place. However, the opponent has the right to apply the advantage rule and declare it to be valid.
 
@@ -317,13 +317,13 @@ In this case, the boule pointed or shot, is valid and anything it has displaced 
 
 ## Points and measuring
 
-### Article 25, Temporary removal of boules
+### Article 25. Temporary removal of boules
 
 In order to measure a point, it is permitted, after having marked their positions, to temporarily remove the boules and obstacles situated between the jack and the boules to be measured.
 
 After measuring, the boules and the obstacles which were removed are put back in place. If the objects cannot be removed, the measuring is done with the aid of calipers.
 
-### Article 26, Measuring of points
+### Article 26. Measuring of points
 
 The measuring of a point is the responsibility of the player who last played or by one of their team-mates. The opponents always have the right to measure after one of these players.
 
@@ -335,7 +335,7 @@ Whatever positions the boules to be measured may hold, and at whatever stage the
 
 By decision of the organising committee, especially in case of televised games, it may be decided that only an umpire is empowered to measure.
 
-### Article 27, Removed Boules
+### Article 27. Removed Boules
 
 It is forbidden for players to pick up played boules before the completion of an end.
 
@@ -345,33 +345,33 @@ No claim is admissible on this subject.
 
 If a player picks up one of their boules from the playing area while their partners have boules remaining, they will not be allowed to play them.
 
-### Article 28, Displacement of the boules or the jack
+### Article 28. Displacement of the boules or the jack
 
 The team, whose player displaces or disturbs the jack or one of the contested boules, while effecting a measurement, loses the point.
 
 If, during the measurement of a point, the umpire disturbs or displaces the jack or a boule, the umpire will make an impartial decision.
 
-### Article 29, Boules equidistant from the jack
+### Article 29. Boules equidistant from the jack
 
 When the two closest boules to the jack belong to opposing teams, and are at an equal distance from it, 3 cases can apply:
 
-1) If the two teams have no more boules to play the end is dead and the jack belongs to the team which had scored the points in the previous end, or who had won the draw.
-2) If only one team has boules at its disposition, it plays them and scores as many points as it has boules closer to the jack than the nearest opponent’s boule.
-3) If both teams have boules at their disposition, it is for the team which played the last boule to play again, then the opposing team, and so on alternately until the point belongs to one of them. When only one team possesses boules, the arrangements set out in the preceding paragraph apply.
+1. If the two teams have no more boules to play the end is dead and the jack belongs to the team which had scored the points in the previous end, or who had won the draw.
+2. If only one team has boules at its disposition, it plays them and scores as many points as it has boules closer to the jack than the nearest opponent’s boule.
+3. If both teams have boules at their disposition, it is for the team which played the last boule to play again, then the opposing team, and so on alternately until the point belongs to one of them. When only one team possesses boules, the arrangements set out in the preceding paragraph apply.
 
 If, after completion of the end, no boules remain within the authorised playing area, the end is null and void.
 
-### Article 30, Foreign bodies adhering to the boules or jack
+### Article 30. Foreign bodies adhering to the boules or jack
 
 Any foreign bodies adhering to the boules or the jack must be removed before measuring a point.
 
-### Article 31, Complaints
+### Article 31. Complaints
 
 To be considered, any complaint must be made to an umpire. As soon as the game is finished, no complaint can be accepted.
 
 ## Discipline
 
-### Article 32, Penalties for absent teams or players
+### Article 32. Penalties for absent teams or players
 
 At the time of the draw and the announcement of its result, the players must be present at the control table. A quarter of an hour after the announcement of these results, the team which is absent from the terrain will be penalised one point which is awarded to their opponents. This time limit is reduced to 5 minutes in games that are timed.
 
@@ -389,7 +389,7 @@ If permission has not been granted the penalties outlined in article 35 shall ap
 
 In the case of an accident or medical problem officially recognised by a doctor, the player may be granted a maximum absence of fifteen minutes. If using this option should prove fraudulent, the player and their team will be immediately excluded from the competition.
 
-### Article 33, Late arrival of players
+### Article 33. Late arrival of players
 
 If, after an end has started, the missing player arrives, they do not take part in this end. The player is accepted into the game only as from the following end.
 
@@ -401,44 +401,44 @@ If the competition is played in leagues, the player will be able to take part in
 
 The first end of a game is considered as having started as soon as the jack has been thrown, regardless of the validity of the throw. The following ends are considered to have started as soon as the last boule from the previous end has stopped.
 
-### Article 34, Replacement of a player
+### Article 34. Replacement of a player
 
 The replacement of a player in Doubles, or of one or two players in Triples, is permitted before the official announcement of the commencement of the competition (gun, whistle, announcement, etc.), on condition that the substitute(s) was/were not previously registered in the competition as belonging to another team.
 
-### Article 35, Penalties
+### Article 35. Penalties
 
 For non-observation of the rules during a game, the players incur the following penalties:
 
-1) Warning, which is officially marked by an umpire presenting a yellow card to the player at fault.
+1. Warning, which is officially marked by an umpire presenting a yellow card to the player at fault.
 
     However, a yellow card for exceeding the time limit will be imposed on all the players of the offending team. If one of these players has already been given a yellow card, they will be penalised by disqualification of the boule played or to be played.
 
-2) Disqualification of the boule played or to be played, which is officially marked by an umpire presenting an orange card to the player at fault.
-3) Exclusion of the responsible player for the game, which is officially marked by an umpire presenting a red card to the player at fault.
-4) Disqualification of the team responsible.
-5) Disqualification of the two teams in case of complicity.
+2. Disqualification of the boule played or to be played, which is officially marked by an umpire presenting an orange card to the player at fault.
+3. Exclusion of the responsible player for the game, which is officially marked by an umpire presenting a red card to the player at fault.
+4. Disqualification of the team responsible.
+5. Disqualification of the two teams in case of complicity.
 
 The warning is a sanction and can only be given after an infringement of the rules. Giving information to players or requesting they should respect the rules at the start of a competition or of a match is not to be considered as a warning.
 
-### Article 36, Bad weather
+### Article 36. Bad weather
 
 In the event of inclement weather, such as heavy rain, any end started must be completed, unless a contrary decision is made by an umpire, who is the only person authorised, after consultation with the jury or organising committee, to make the decision to stop the games or, for the cancellation of the competition in the case of force majeure.
 
-### Article 37, New phase of play
+### Article 37. New phase of play
 
 If, after the announcement to start a new phase of the competition (2nd round, 3rd round, etc.), certain games of the previous phase have not been completed, an umpire may, noting that the smooth running of the competition can no longer be assured, ask the jury or the organising committee to stop all outstanding games in progress or even the competition.
 
-### Article 38, Lack of Sportsmanship
+### Article 38. Lack of Sportsmanship
 
 The teams that argue during a game, who show lack of sportsmanship and respect towards the public, the organisers or the umpires, will be excluded from the competition. This exclusion can incur non-acceptance of the results, as well as the application of penalties set out in article 39.
 
-### Article 39, Bad behaviour
+### Article 39. Bad behaviour
 
 The player who is guilty of bad behaviour, or worse, violence towards an official, an umpire, another player or a spectator incurs one or several of the following penalties, depending on the seriousness of the offence.
 
-1) Exclusion from the competition.
-2) Withdrawal of licence or of the official document.
-3) Confiscation or restitution of expenses and prizes.
+1. Exclusion from the competition.
+2. Withdrawal of licence or of the official document.
+3. Confiscation or restitution of expenses and prizes.
 
 The penalty imposed on the guilty player can also be imposed on their team-mates.
 
@@ -456,7 +456,7 @@ It’s forbidden to smoke during play, including electronic cigarettes. It is al
 
 Any player who does not observe these rules, will be excluded from the competition if they persist after a warning from an umpire.
 
-### Article 40, Duties of the Umpires
+### Article 40. Duties of the Umpires
 
 The umpires designated to control the competitions are charged to be on the watch for strict application of the rules of play and the administration rules which complete them.
 
@@ -464,7 +464,7 @@ Subject to the seriousness of the offence, they have the authority to exclude fo
 
 The spectators with valid or suspended licences, who, by their behaviour, are the origin of incidents on the terrain of play, will be the subject of an umpire’s report to the Federal executive. The latter will summon the guilty party or parties before a competent Disciplinary Committee who will decide on the penalties to apply.
 
-### Article 41, Composition and decisions of the Jury
+### Article 41. Composition and decisions of the Jury
 
 Any case not provided for in the rules is submitted to an umpire who can refer it to the competition’s jury. This jury comprises at least 3 people and at the most 5 people. The decisions taken by the jury in applying this paragraph are without appeal. In the case of a split vote, the president of the jury has the casting vote.
 
