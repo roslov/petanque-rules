@@ -305,7 +305,7 @@ Any boule pointed that is accidentally stopped or deflected by a member of the t
 
 Any boule pointed that is stopped or deflected unintentionally by the opposing team may, at the player’s discretion, be replayed or left where it came to rest.
 
-### Article 20 bis. Boule shot or struck
+### Article 20a. Boule shot or struck
 
 1. When a boule shot or struck is accidentally stopped or deflected by a player, the opposing team may:
     - a) Leave it where it came to rest;
