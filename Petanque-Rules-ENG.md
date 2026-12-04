@@ -60,6 +60,7 @@ Painted jacks are permitted, but neither these nor wooden jacks must be able to 
 ### Article 4. Licences
 
 To enter a competition, each player must present their paper or digital licence or, if in accordance with their federation’s regulations, a document proving their identity and membership of that federation.
+
 Any player having failed to submit or present the required document to the official table within 30 minutes of the umpire’s starting signal (whistle, announcement, siren, etc.) will forfeit their right to take part in the competition.
 
 ## Game
@@ -201,7 +202,7 @@ Players are not permitted to change a jack or a boule during a game, except wher
 1. It cannot be found within two minutes, regardless of the type of competition.
 2. It breaks. In this case, the largest piece is taken into account, even if it is in an out- of-bounds area. Should the pieces be equal in size, the piece closest to the initial position of the jack, whether marked or not, shall be taken into account. If boules remain to be played, the broken jack or boule must, after any necessary measurement, be replaced immediately by a jack or boule, of the same or similar diameter. If it is a boule, the player may take a new full set of boules on the next end.
 
-### Jack
+## Jack
 
 ### Article 12. Jack covered or displaced
 
@@ -245,6 +246,7 @@ If, during an end, the jack is dead:
     - b) Place the jack beyond its new position, on the line extending from its original position through its new position, provided that it is no more than 20 m from the throwing circle (or 15 metres for the younger players) including placing it in an out-of-bounds area.
 
 **Sub-paragraph 2 b)** only applies if the jack was marked. If this is not the case, the jack will remain where it comes to rest.
+
 If, after being struck, the jack travels to an out-of-bounds area and then returns to the playing area, it is dead and [Article 14](#article-13-displacement-of-the-jack-in-another-game) shall apply.
 
 ## Boules
