@@ -101,11 +101,11 @@ Le cercle de lancement doit être tracé ou posé à au moins 50 cm de tout obst
 
 L’intérieur du cercle peut être nettoyé entièrement durant toute la mène mais il doit être remis dans son état original à la fin de celle-ci.
 
-Les pieds doivent être entièrement à l’intérieur du cercle, ne pas le mordre de quelque côté que ce soit, ni en surplomber une limite. Ils ne doivent en sortir ou être entièrement décollés du sol que lorsque le but ou la boule lancée a touché celui-ci. Aucune autre partie du corps ne doit toucher le sol à l’extérieur du cercle. Tout joueur ne respectant pas cette disposition, encourt les pénalités prévues à l’article 36.
+Les pieds doivent être entièrement à l’intérieur du cercle, ne pas le mordre de quelque côté que ce soit, ni en surplomber une limite. Ils ne doivent en sortir ou être entièrement décollés du sol que lorsque le but ou la boule lancée a touché celui-ci. Aucune autre partie du corps ne doit toucher le sol à l’extérieur du cercle. Tout joueur ne respectant pas cette disposition, encourt les pénalités prévues à [l’article 36](#article-36-sanctions).
 
 Par exception, les handicapés d’un membre inférieur sont autorisés à ne placer qu’un pied à l’intérieur du cercle, l’autre ne devant pas être en avant du premier. Pour ceux évoluant en fauteuil roulant, au moins une roue (celle du bras porteur) doit reposer à l’intérieur du cercle.
 
-Si un joueur ramasse, soulève partiellement ou efface un cercle marqué ou non alors qu’il reste des boules à jouer, le cercle est remis en place mais seuls les adversaires sont autorisés à jouer leurs boules. Tout joueur ne respectant pas cette disposition, encourt les pénalités prévues à l’article 36.
+Si un joueur ramasse, soulève partiellement ou efface un cercle marqué ou non alors qu’il reste des boules à jouer, le cercle est remis en place mais seuls les adversaires sont autorisés à jouer leurs boules. Tout joueur ne respectant pas cette disposition, encourt les pénalités prévues à [l’article 36](#article-36-sanctions).
 
 L’adversaire de celui qui a ramassé indûment un cercle non marqué le remet du mieux possible, même approximativement, à la place où il se trouvait.
 
@@ -152,7 +152,7 @@ L’équipe qui gagne le droit de lancer le but — soit après tirage au sort, 
 
 S’il est infructueux le but est remis à l’équipe adverse qui lance le but à son tour. En cas de jet infructueux, le but est rendu à la première équipe qui doit le placer dans une position réglementaire. Si le joueur qui en est chargé ne respecte pas cette obligation, il reçoit un avertissement mais conserve le droit de le reposer de façon réglementaire.
 
-Il sera fait application des sanctions prévues à l’article 36.
+Il sera fait application des sanctions prévues à [l’article 36](#article-36-sanctions).
 
 Le lancer du but par un joueur d’une équipe n’implique pas qu’il soit dans l’obligation de jouer le premier.
 
@@ -172,7 +172,7 @@ Si un joueur ramasse le but marqué alors qu’il reste des boules à jouer, le 
 
 L’adversaire de celui qui a ramassé indûment un but non marqué le remet du mieux possible, même approximativement, à la place où il se trouvait.
 
-Tout joueur ne respectant pas cette disposition, encourt les sanctions prévues à l’article 36.
+Tout joueur ne respectant pas cette disposition, encourt les sanctions prévues à [l’article 36](#article-36-sanctions).
 
 ### Article 9. Annulation du but en cours de mène
 
@@ -182,7 +182,7 @@ Le but est nul dans les sept cas suivants :
 
     Si l’assise d’un but est au-delà de la limite d’un terrain autorisé, il est nul.
 
-2. Quand, se trouvant en terrain autorisé, le but déplacé n’est pas visible du cercle, dans les conditions prévues à l’article 7. Toutefois, le but masqué par une boule n’est pas nul. Un arbitre est autorisé à enlever momentanément une boule pour constater si le but est visible.
+2. Quand, se trouvant en terrain autorisé, le but déplacé n’est pas visible du cercle, dans les conditions prévues à [l’article 7](#article-7-conditions-r%C3%A9glementaires-pour-le-lancer-du-but). Toutefois, le but masqué par une boule n’est pas nul. Un arbitre est autorisé à enlever momentanément une boule pour constater si le but est visible.
 3. Quand le but est déplacé à plus de 20 mètres (pour les juniors et seniors) ou 15 mètres (pour les plus jeunes) ou à moins de 3 mètres du cercle de lancement.
 4. Quand, en terrains tracés, l’assise du but est à l’extérieur de la limite du terrain autorisé des jeux contigus au jeu utilisé, y compris en fond de cadre.
 5. Quand le but déplacé est introuvable, le temps de recherche étant limité à deux minutes.
@@ -194,7 +194,7 @@ Il est formellement interdit aux joueurs de supprimer, déplacer ou écraser un 
 
 Lors d’un tir, tout balayage du terrain devant la boule ou le but est strictement interdit.
 
-Pour non-respect de cette règle, le joueur fautif encourt les sanctions prévues à l’article 36.
+Pour non-respect de cette règle, le joueur fautif encourt les sanctions prévues à [l’article 36](#article-36-sanctions).
 
 ### Article 11. Changement de but ou de boule
 
@@ -221,13 +221,13 @@ Si le but est déplacé par l’effet d’une boule jouée de cette partie, il e
 
 ### Article 13. Déplacement du but dans un autre jeu
 
-Si, au cours d’une mène, le but est déplacé sur un autre terrain de jeu, limité ou non, le but est bon, sous réserve des dispositions de l’article 9.
+Si, au cours d’une mène, le but est déplacé sur un autre terrain de jeu, limité ou non, le but est bon, sous réserve des dispositions de [l’article 9](#article-9-annulation-du-but-en-cours-de-m%C3%A8ne).
 
 Les joueurs utilisant ce but attendront, s’il y a lieu, la fin de la mène commencée par les joueurs se trouvant sur l’autre terrain de jeu, pour finir la leur.
 
 Les joueurs concernés par l’application de cet article doivent faire preuve de patience et de courtoisie.
 
-A la mène suivante, les équipes continuent sur le terrain qui leur a été affecté et le but est relancé du point où il se trouvait lorsqu’il a été déplacé, sous réserve des dispositions de l’article 7.
+A la mène suivante, les équipes continuent sur le terrain qui leur a été affecté et le but est relancé du point où il se trouvait lorsqu’il a été déplacé, sous réserve des dispositions de [l’article 7](#article-7-conditions-r%C3%A9glementaires-pour-le-lancer-du-but).
 
 ### Article 14. Règles à appliquer si le but est nul
 
@@ -247,7 +247,7 @@ Si, au cours d’une mène, le but est nul, trois cas se présentent :
 
 L’alinéa b ne peut être appliqué que si le but a été préalablement marqué. Si tel n’est pas le cas, le but restera où il se trouve.
 
-Si, après avoir été frappé, le but passe dans sa course en terrain interdit pour revenir finalement en terrain de jeu, il est considéré comme nul et il y a lieu d’appliquer les dispositions de l’article 14.
+Si, après avoir été frappé, le but passe dans sa course en terrain interdit pour revenir finalement en terrain de jeu, il est considéré comme nul et il y a lieu d’appliquer les dispositions de [l’article 14](#article-14-r%C3%A8gles-%C3%A0-appliquer-si-le-but-est-nul).
 
 ## Boules
 
@@ -259,13 +259,13 @@ Le joueur ne doit s’aider d’aucun objet, ni tracer de trait sur le sol pour 
 
 Les boules doivent être jouées une par une.
 
-Toute boule lancée ne peut être rejouée. Toutefois, doivent être rejouées les boules arrêtées, ou déviées involontairement dans leur course entre le cercle de lancement et le but, par une boule ou un but provenant d’un autre jeu, par un animal, par tout objet mobile, ballon, etc. et dans le cas prévu à l’article 8.
+Toute boule lancée ne peut être rejouée. Toutefois, doivent être rejouées les boules arrêtées, ou déviées involontairement dans leur course entre le cercle de lancement et le but, par une boule ou un but provenant d’un autre jeu, par un animal, par tout objet mobile, ballon, etc. et dans le cas prévu à [l’article 8](#article-8-validit%C3%A9-du-lancer-du-but).
 
-Avant de lancer sa boule, le joueur doit enlever de celle-ci toute trace de boue ou de dépôt quelconque, sous peine des sanctions prévues à l’article 36.
+Avant de lancer sa boule, le joueur doit enlever de celle-ci toute trace de boue ou de dépôt quelconque, sous peine des sanctions prévues à [l’article 36](#article-36-sanctions).
 
 Si la première boule jouée se trouve en terrain interdit, c’est à l’adversaire de jouer puis alternativement tant qu’il n’y aura pas de boules en terrain autorisé.
 
-Si aucune boule ne se trouve plus en terrain autorisé à la suite d’un tir ou d’un appoint, il est fait application des dispositions de l’article 30 relatives au point nul.
+Si aucune boule ne se trouve plus en terrain autorisé à la suite d’un tir ou d’un appoint, il est fait application des dispositions de [l’article 30](#article-30-boules-%C3%A0-%C3%A9gale-distance-du-but) relatives au point nul.
 
 ### Article 17. Attitude des joueurs et des spectateurs durant la partie
 
@@ -275,7 +275,7 @@ Les adversaires ne doivent ni marcher, ni gesticuler, ni rien faire qui puisse d
 
 Les adversaires doivent se tenir au-delà du but ou en arrière du joueur et, dans les deux cas, de côté par rapport au sens du jeu et à au moins 2 mètres de l’un ou de l’autre.
 
-Tout joueur interrompant ou perturbant une partie qui se déroule sur un terrain voisin se verra appliquer les sanctions de l’article 36.
+Tout joueur interrompant ou perturbant une partie qui se déroule sur un terrain voisin se verra appliquer les sanctions de [l’article 36](#article-36-sanctions).
 
 Les joueurs qui n’observeraient pas ces prescriptions pourraient même être exclus de la compétition si, après avertissement d’un arbitre, ils persistaient dans leur manière de faire.
 
