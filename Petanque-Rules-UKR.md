@@ -517,3 +517,8 @@
 ---
 
 *Правила затверджені та ратифіковані FIPJP, набирають чинності з 1 січня 2027 року.*
+
+Джерела:
+
+- https://fipjp.org/images/reglemts-rules2027/ReglementOfficielPetanqueFIPJP-fr.pdf
+- https://fipjp.org/images/reglemts-rules2027/FIPJP_Rules_sport_petanque2027.pdf
