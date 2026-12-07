@@ -520,3 +520,5 @@ Only the umpire shall be authorised to grant the time-out, monitor its duration 
 ---
 
 *Rules approved and ratified by the FIPJP, to come into force on 1 January 2027.*
+
+Source: https://fipjp.org/images/reglemts-rules2027/FIPJP_Rules_sport_petanque2027.pdf

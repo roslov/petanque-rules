@@ -519,3 +519,5 @@ Seul l’arbitre sera habilité à accorder ce temps mort, à contrôler sa dur�
 *Règlement approuvé et validé par le Congrès de la FIPJP lors du Championnat du Monde seniors à Khon-Kaen en Thaïlande, le 21 novembre 2026.*
 
 *Applicable dès le 1er janvier 2027*
+
+Source: https://fipjp.org/images/reglemts-rules2027/ReglementOfficielPetanqueFIPJP-fr.pdf
