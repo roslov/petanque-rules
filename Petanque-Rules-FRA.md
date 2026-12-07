@@ -176,7 +176,7 @@ Tout joueur ne respectant pas cette disposition, encourt les sanctions prévues 
 
 ### Article 9. Annulation du but en cours de mène
 
-Le but est nul dans les sept cas suivants :
+Le but est nul dans les six cas suivants :
 
 1. Un but déplacé en terrain interdit est nul, même s’il revient finalement en terrain autorisé.
 
@@ -201,7 +201,7 @@ Pour non-respect de cette règle, le joueur fautif encourt les sanctions prévue
 Il est interdit aux joueurs de changer de but ou de boule en cours de partie, sauf dans les cas suivants :
 
 1. Il ou elle est introuvable, le temps de recherche étant limité à deux minutes. Quel que soit le type de compétition.
-2. Il ou elle se casse : en ce cas le plus gros morceau est pris en considération, y compris en terrain interdit. Au cas où les deux parties sont identiques, c’est la partie la plus près de la position initiale du but marqué ou de sa position estimée s’il n’avait pas été marqué, qui sera prise en compte. S’il reste des boules à jouer, il ou elle est immédiatement remplacé (e), après mesure éventuellement nécessaire, par une boule ou un but de diamètre identique ou avoisinant. A la mène suivante, le joueur concerné peut prendre un nouveau jeu de boules complet.
+2. Il ou elle se casse : en ce cas le plus gros morceau est pris en considération, y compris en terrain interdit. Au cas où les deux parties sont identiques, c’est la partie la plus près de la position initiale du but marqué ou de sa position estimée s’il n’avait pas été marqué, qui sera prise en compte. S’il reste des boules à jouer, il ou elle est immédiatement remplacé(e), après mesure éventuellement nécessaire, par une boule ou un but de diamètre identique ou avoisinant. A la mène suivante, le joueur concerné peut prendre un nouveau jeu de boules complet.
 
 ## But
 
@@ -287,7 +287,7 @@ En cours de mène, les boules sortant du cadre affecté sont bonnes sauf applica
 
 ### Article 19. Boules nulles
 
-Dès l’instant que l’assise de la boule est à l’extérieur de la limite d’un terrain autorisé, elle est nulle.
+Dès l’instant que l’assise de la boule est à l’extérieur de la limite d’un terrain autorisé, elle est nulle. Quand, en terrains tracés, l’assise de la boule est à l’extérieur de la limite du terrain autorisé des jeux contigus au jeu utilisé, y compris en fond de cadre, elle est nulle.
 
 Si la boule revient ensuite en terrain de jeu, soit par la pente du terrain, soit parce qu’elle est renvoyée par un obstacle, mobile ou immobile, elle est immédiatement enlevée du jeu, et tout ce qu’elle a pu déplacer, après son passage en terrain interdit, est remis en place à condition que ces objets aient été marqués.
 
@@ -516,6 +516,6 @@ Seul l’arbitre sera habilité à accorder ce temps mort, à contrôler sa dur�
 
 ---
 
-*Règlement approuvé et validé par le congrès de la FIPJP lors du championnat du monde seniors en Thaïlande, le 21 novembre 2026.*
+*Règlement approuvé et validé par le Congrès de la FIPJP lors du Championnat du Monde seniors à Khon-Kaen en Thaïlande, le 21 novembre 2026.*
 
 *Applicable dès le 1er janvier 2027*
