@@ -39,9 +39,9 @@ La Pétanque se joue avec des boules agréées par la FIPJP et répondant aux ca
 
 ### Article 2 bis. Sanctions pour boules non-conformes
 
-Tout joueur coupable d’une infraction aux dispositions de l’alinéa 4) de l’article précédent est immédiatement exclu de la compétition, ainsi que son ou ses partenaires.
+Tout joueur coupable d’une infraction aux dispositions de l’alinéa 4) de [l’article précédent](#article-2-caract%C3%A9ristiques-des-boules-agr%C3%A9%C3%A9es) est immédiatement exclu de la compétition, ainsi que son ou ses partenaires.
 
-Si une boule non truquée, mais usagée ou de fabrication défectueuse, ne subit pas avec succès les examens de contrôle ou ne répond pas aux normes figurant dans les alinéas 1, 2 et 3 de l’article précédent, le joueur doit la changer. Il peut aussi changer de jeu.
+Si une boule non truquée, mais usagée ou de fabrication défectueuse, ne subit pas avec succès les examens de contrôle ou ne répond pas aux normes figurant dans les alinéas 1, 2 et 3 de [l’article précédent](#article-2-caract%C3%A9ristiques-des-boules-agr%C3%A9%C3%A9es), le joueur doit la changer. Il peut aussi changer de jeu.
 
 Les réclamations portant sur ces trois alinéas et formulées par des joueurs, ne sont recevables qu’avant le début de la partie. Ces derniers ont donc intérêt à s’assurer que leurs boules et celles de leurs adversaires répondent bien aux normes édictées.
 
@@ -168,7 +168,7 @@ Avant que le but soit donné à l’adversaire pour qu’il le lance ou le pose,
 
 Si l’adversaire a également joué une boule, le but est définitivement considéré comme valable et aucune réclamation n’est admise.
 
-Si un joueur ramasse le but marqué alors qu’il reste des boules à jouer, le but est remis en place et seuls les adversaires sont autorisés à jouer leurs boules.
+Si un joueur ramasse le but marqué ou non marqué alors qu’il reste des boules à jouer, le but est remis en place et seuls les adversaires sont autorisés à jouer leurs boules.
 
 L’adversaire de celui qui a ramassé indûment un but non marqué le remet du mieux possible, même approximativement, à la place où il se trouvait.
 
@@ -281,13 +281,15 @@ Les joueurs qui n’observeraient pas ces prescriptions pourraient même être e
 
 ### Article 18. Lancer des boules et boules sorties du terrain
 
-Nul ne peut, pour essai, lancer une de ses boules pendant une partie, même hors du terrain où il joue. Les joueurs qui n’observeraient pas cette prescription pourraient être frappés des sanctions prévues à l’article 36.
+Nul ne peut, pour essai, lancer une de ses boules pendant une partie, même hors du terrain où il joue. Les joueurs qui n’observeraient pas cette prescription pourraient être frappés des sanctions prévues à [l’article 36](#article-36-sanctions).
 
-En cours de mène, les boules sortant du cadre affecté sont bonnes sauf application de l’article 19.
+En cours de mène, les boules sortant du cadre affecté sont bonnes sauf application de [l’article 19](#article-19-boules-nulles).
 
 ### Article 19. Boules nulles
 
-Dès l’instant que l’assise de la boule est à l’extérieur de la limite d’un terrain autorisé, elle est nulle. Quand, en terrains tracés, l’assise de la boule est à l’extérieur de la limite du terrain autorisé des jeux contigus au jeu utilisé, y compris en fond de cadre, elle est nulle.
+Dès l’instant que l’assise de la boule est à l’extérieur de la limite d’un terrain autorisé, elle est nulle.
+
+Quand, en terrains tracés, l’assise de la boule est à l’extérieur de la limite du terrain autorisé des jeux contigus au jeu utilisé, y compris en fond de cadre, elle est nulle.
 
 Si la boule revient ensuite en terrain de jeu, soit par la pente du terrain, soit parce qu’elle est renvoyée par un obstacle, mobile ou immobile, elle est immédiatement enlevée du jeu, et tout ce qu’elle a pu déplacer, après son passage en terrain interdit, est remis en place à condition que ces objets aient été marqués.
 
@@ -310,7 +312,7 @@ Toute boule pointée, arrêtée ou déviée involontairement par un adversaire, 
     - b. Placer la boule dans le prolongement d’une ligne allant de sa place primitive à l’endroit où elle se trouve, à la distance maximale de 20 mètres (pour les juniors et seniors) ou 15 mètres (pour les plus jeunes) du cercle y compris en terrain interdit.
 2. Quand une boule tirée, est arrêtée ou déviée involontairement par un joueur, son adversaire peut :
     - a. La laisser à son point d’immobilisation
-    - b. Placer la boule dans le prolongement d’une ligne allant de la place de la boule frappée, à la distance maximale de 20 mètres (pour les juniors et seniors) ou 15 mètres (pour les plus jeunes) du cercle y compris en terrain interdit.
+    - b. Placer la boule dans le prolongement d’une ligne allant de la place de la boule frappée, où elle se trouve à la distance maximale de 20 mètres (pour les juniors et seniors) ou 15 mètres (pour les plus jeunes) du cercle y compris en terrain interdit.
 
 Dans les deux cas, l’alinéa b ne peut être appliqué que si la boule frappée a été préalablement marquée.
 
@@ -318,7 +320,7 @@ Dans les deux cas, l’alinéa b ne peut être appliqué que si la boule frappé
 
 Dès que le but est lancé, tout joueur dispose d’une durée maximale d’une minute pour lancer sa boule. Ce délai court dès l’arrêt du but ou de la boule jouée précédemment ou, s’il a fallu effectuer la mesure d’un point, dès que cette dernière a été réalisée.
 
-Tout joueur ne respectant pas ce délai, encourt les sanctions prévues à l’article 36.
+Tout joueur ne respectant pas ce délai, encourt les sanctions prévues à [l’article 36](#article-36-sanctions).
 
 ### Article 22. Boules déplacées
 
@@ -340,7 +342,7 @@ La boule jouée d’un autre cercle est nulle et tout ce qui a été déplacé e
 
 Toutefois, l’adversaire a le droit de faire appliquer la règle de l’avantage, dans ce cas tout restera à sa nouvelle place.
 
-Il sera fait application de l’article 36.
+Il sera fait application de [l’article 36](#article-36-sanctions).
 
 ### Article 25. Joueur lançant une boule alors que son équipe a déjà le point.
 
@@ -360,7 +362,7 @@ La mesure d’un point incombe au joueur qui a joué le dernier ou à l’un de 
 
 Les mesures doivent être effectuées avec des instruments appropriés, chaque équipe devant en posséder un.
 
-Il est notamment interdit d’effectuer des mesures avec les pieds. Le joueur ne respectant pas cette prescription encourt les sanctions prévues à l’article 36.
+Il est notamment interdit d’effectuer des mesures avec les pieds. Le joueur ne respectant pas cette prescription encourt les sanctions prévues à [l’article 36](#article-36-sanctions).
 
 Quel que soit le rang des boules à mesurer, et le moment de la mène, un arbitre peut être consulté et sa décision est sans appel. Les joueurs doivent se tenir à au moins deux mètres de lui quand il effectue une mesure.
 
@@ -416,7 +418,7 @@ Une équipe incomplète a la faculté de commencer la partie sans attendre son j
 
 Aucun joueur ne peut s’absenter d’une partie ou quitter les terrains de jeu sans l’autorisation d’un arbitre. En tout état de cause cette sortie n’interrompt ni le déroulement de la partie, ni l’obligation pour ses partenaires de jouer leurs boules dans la minute impartie. S’il n’est pas revenu au moment où il devrait jouer ses boules celles-ci sont annulées à raison d’une boule par minute.
 
-Si l’autorisation n’a pas été accordée, il sera fait application des sanctions de l’article 36.
+Si l’autorisation n’a pas été accordée, il sera fait application des sanctions de [l’article 36](#article-36-sanctions).
 
 En cas d’accident ou de problème médical dûment constaté par un médecin ou par l’arbitre il pourra être accordé une interruption maximale d’un quart d’heure pour les parties aux points. Concernant les parties en temps limité, il pourra être accordé au joueur concerné une interruption maximal d’un quart d’heure sans toutefois interrompre le déroulement de la partie. En cas de nouveau problème médical le joueur ne sera plus autorisé à poursuivre la compétition.
 
@@ -468,7 +470,7 @@ Si, après l’annonce du début d’une nouvelle phase de la compétition (2èm
 
 ### Article 39. Manque de sportivité
 
-Les équipes qui disputeraient une partie en faisant preuve de manque de sportivité et de respect envers le public, dirigeants ou arbitres, seront exclues de la compétition. Cette exclusion peut entraîner la non-homologation des résultats éventuellement obtenus, ainsi que l’application des sanctions prévues à l’article 36.
+Les équipes qui disputeraient une partie en faisant preuve de manque de sportivité et de respect envers le public, dirigeants ou arbitres, seront exclues de la compétition. Cette exclusion peut entraîner la non-homologation des résultats éventuellement obtenus, ainsi que l’application des sanctions prévues à [l’article 36](#article-36-sanctions).
 
 ### Article 40. Mauvais comportement
 
@@ -516,8 +518,8 @@ Seul l’arbitre sera habilité à accorder ce temps mort, à contrôler sa dur�
 
 ---
 
-*Règlement approuvé et validé par le Congrès de la FIPJP lors du Championnat du Monde seniors à Khon-Kaen en Thaïlande, le 21 novembre 2026.*
+*Règlement approuvé et validé par le congrès de la FIPJP lors du championnat du monde seniors en Thaïlande, le 21 novembre 2026.*
 
-*Applicable dès le 1er janvier 2027*
+*Applicable dès le 1er janvier 2027 — dernière version du 20/12/2026*
 
-Source: https://fipjp.org/images/reglemts-rules2027/ReglementOfficielPetanqueFIPJP-fr.pdf
+Source: https://fipjp.org/images/reglemts-rules2027/Reglement-petanque-2027_fr.pdf
